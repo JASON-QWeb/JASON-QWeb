@@ -14,8 +14,8 @@ Interested in AI Agent apps, Future web design, LLMs...
 <details open>
 <summary><b>2026</b></summary>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/token-activity-2026-dark.svg?v=8eba23fc24c4">
-  <img alt="Token activity heatmap for 2026: 24.1B tokens. Companies: OpenAI 75.9%, Anthropic 8.4%, Qwen 7.5%, Google 3.7%, Other 4.4%." src="assets/token-activity-2026-light.svg?v=65d2e2ca3e93" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/token-activity-2026-dark.svg?v=0c1fee4ffa4d">
+  <img alt="Token activity heatmap for 2026: 24.3B tokens. Companies: OpenAI 75.5%, Anthropic 8.8%, Qwen 7.5%, Google 4.0%, Other 4.3%." src="assets/token-activity-2026-light.svg?v=bfa6da0e01e1" width="100%">
 </picture>
 </details>
 <details>

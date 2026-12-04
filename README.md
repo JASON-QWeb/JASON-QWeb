@@ -8,6 +8,16 @@ Interested in AI Agent apps, Future web design, LLMs...
 
 **Web:** [www.playai.click](https://www.playai.click)
 
+## Contributed to
+
+- **[dbx](https://github.com/t8y2/dbx)** **⭐ 32,392** — Cross-platform database client.
+
+## Projects
+
+- **[Vorela](https://github.com/JASON-QWeb/Vorela)** **⭐ 4** — Turn photos into AI live hosts.
+- **[DevLite](https://github.com/JASON-QWeb/DevLite)** **⭐ 6** — Visual web editor with AI prompts.
+- **[AiChat-QuickJump](https://github.com/JASON-QWeb/AiChat-QuickJump)** **⭐ 70** — Navigate and bookmark AI chats.
+
 **Token Activity**
 
 <!-- TOKEN-ACTIVITY:START -->

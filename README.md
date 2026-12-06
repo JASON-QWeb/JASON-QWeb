@@ -2,7 +2,7 @@
 
 **AI Native Developer**
 
-Interested in AI Agent apps, Future web design, LLMs...
+Interested in AI Agent apps, Future web design, LLMs
 
 **Tech stack:** TypeScript · Go · PostgreSQL · PyTorch ...
 
@@ -10,13 +10,13 @@ Interested in AI Agent apps, Future web design, LLMs...
 
 ## Contributed to
 
-- **[dbx](https://github.com/t8y2/dbx)** **⭐ 32,392** — Cross-platform database client.
+- **[dbx](https://github.com/t8y2/dbx)** **⭐ 32,392** — lightweight cross-platform database client for 100+ databases
 
 ## Projects
 
-- **[Vorela](https://github.com/JASON-QWeb/Vorela)** **⭐ 4** — Turn photos into AI live hosts.
-- **[DevLite](https://github.com/JASON-QWeb/DevLite)** **⭐ 6** — Visual web editor with AI prompts.
-- **[AiChat-QuickJump](https://github.com/JASON-QWeb/AiChat-QuickJump)** **⭐ 70** — Navigate and bookmark AI chats.
+- **[Vorela](https://github.com/JASON-QWeb/Vorela)** **⭐ 4** — Turn photos into AI live hosts, support live commerce, chatting and singing
+- **[DevLite](https://github.com/JASON-QWeb/DevLite)** **⭐ 6** — Visual web editor with AI prompts
+- **[AiChat-QuickJump](https://github.com/JASON-QWeb/AiChat-QuickJump)** **⭐ 70** — Navigation timeline and bookmark AI chats
 
 **Token Activity**
 

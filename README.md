@@ -10,13 +10,15 @@ Interested in AI Agent apps, Future web design, LLMs
 
 ## Contributed to
 
-- **[dbx](https://github.com/t8y2/dbx)** **⭐ 32,392** — lightweight cross-platform database client for 100+ databases
+- **[dbx](https://github.com/t8y2/dbx)** **⭐ 32,520** — lightweight cross-platform database client for 100+ databases
 
-## Projects
+## What I’m working on
 
-- **[Vorela](https://github.com/JASON-QWeb/Vorela)** **⭐ 4** — Turn photos into AI live hosts, support live commerce, chatting and singing
+- **[Vorela](https://github.com/JASON-QWeb/Vorela)** **⭐ 5** — Turn photos into AI live hosts, support live commerce, chatting and singing
 - **[DevLite](https://github.com/JASON-QWeb/DevLite)** **⭐ 6** — Visual web editor with AI prompts
 - **[AiChat-QuickJump](https://github.com/JASON-QWeb/AiChat-QuickJump)** **⭐ 70** — Navigation timeline and bookmark AI chats
+- **[tiny-rsi-skill](https://github.com/JASON-QWeb/tiny-rsi-skill)** — Agent skills refined through RSI and automated research using billions of tokens
+- **[MyCurl](https://github.com/JASON-QWeb/MyCurl)** — Lightweight Rust API client. Paste cURL command to save request.
 
 **Token Activity**
 

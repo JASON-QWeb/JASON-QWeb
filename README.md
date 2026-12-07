@@ -15,9 +15,9 @@ Interested in AI Agent apps, Future web design, LLMs
 ## What I’m working on
 
 - **[Vorela](https://github.com/JASON-QWeb/Vorela)** **⭐ 5** — Turn photos into AI live hosts, support live commerce, chatting and singing
+- **[tiny-rsi-skill](https://github.com/JASON-QWeb/tiny-rsi-skill)** — Agent skills refined through RSI and automated research using billions of tokens
 - **[DevLite](https://github.com/JASON-QWeb/DevLite)** **⭐ 6** — Visual web editor with AI prompts
 - **[AiChat-QuickJump](https://github.com/JASON-QWeb/AiChat-QuickJump)** **⭐ 70** — Navigation timeline and bookmark AI chats
-- **[tiny-rsi-skill](https://github.com/JASON-QWeb/tiny-rsi-skill)** — Agent skills refined through RSI and automated research using billions of tokens
 - **[MyCurl](https://github.com/JASON-QWeb/MyCurl)** — Lightweight Rust API client. Paste cURL command to save request.
 
 **Token Activity**

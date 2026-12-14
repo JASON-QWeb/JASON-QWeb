@@ -10,7 +10,7 @@ Interested in AI Agent apps, Future web design, LLMs
 
 ## Contributed to
 
-- **[dbx](https://github.com/t8y2/dbx)** **⭐ 33,131** — lightweight cross-platform database client for 100+ databases
+- **[dbx](https://github.com/t8y2/dbx)** **⭐ 33,208** — lightweight cross-platform database client for 100+ databases
 
 ## What I’m working on
 

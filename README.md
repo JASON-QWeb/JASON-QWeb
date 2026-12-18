@@ -6,8 +6,8 @@
 
 ## Contributed to
 
-- **[T3 Code](https://github.com/pingdotgg/t3code)** **⭐ 103,755** — The best way to control Claude Code, Codex and more from any computer or phone
-- **[dbx](https://github.com/t8y2/dbx)** **⭐ 33,766** — lightweight cross-platform database client for 100+ databases
+- **[T3 Code](https://github.com/pingdotgg/t3code)** **⭐ 104,694** — The best way to control Claude Code, Codex and more from any computer or phone
+- **[dbx](https://github.com/t8y2/dbx)** **⭐ 33,916** — lightweight cross-platform database client for 100+ databases
 
 ## What I’m working on
 

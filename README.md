@@ -6,13 +6,13 @@
 
 ## Contributed to
 
-- **[T3 Code](https://github.com/pingdotgg/t3code)** **⭐ 105,585** — The best way to control Claude Code, Codex and more from any computer or phone
-- **[dbx](https://github.com/t8y2/dbx)** **⭐ 33,974** — lightweight cross-platform database client for 100+ databases
+- **[T3 Code](https://github.com/pingdotgg/t3code)** **⭐ 107,462** — The best way to control Claude Code, Codex and more from any computer or phone
+- **[dbx](https://github.com/t8y2/dbx)** **⭐ 34,189** — lightweight cross-platform database client for 100+ databases
 
 ## What I’m working on
 
 - **[Vorela](https://github.com/JASON-QWeb/Vorela)** **⭐ 6** — Turn photos into AI live hosts, support live commerce, chatting and singing
-- **[DevLite](https://github.com/JASON-QWeb/DevLite)** **⭐ 6** — Visual web editor with AI prompts
+- **[DevLite](https://github.com/JASON-QWeb/DevLite)** **⭐ 7** — Visual web editor with AI prompts
 - **[AiChat-QuickJump](https://github.com/JASON-QWeb/AiChat-QuickJump)** **⭐ 70** — Navigation timeline and bookmark AI chats
 - **[MyCurl](https://github.com/JASON-QWeb/MyCurl)** — Lightweight Rust API client. Paste cURL command to save request.
 

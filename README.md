@@ -79,8 +79,8 @@
 <details open>
 <summary><b>2026</b></summary>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/token-activity-2026-dark.svg?v=23923d99e566">
-  <img alt="Token activity heatmap for 2026: 32.2B tokens. Companies: OpenAI 76.6%, Anthropic 8.4%, Google 6.1%, Qwen 5.6%, Other 3.3%." src="assets/token-activity-2026-light.svg?v=8ef8b284d256" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/token-activity-2026-dark.svg?v=8593ac435326">
+  <img alt="Token activity heatmap for 2026: 32.7B tokens. Companies: OpenAI 76.8%, Anthropic 8.3%, Google 6.1%, Qwen 5.6%, Other 3.2%." src="assets/token-activity-2026-light.svg?v=d64f66ebb767" width="100%">
 </picture>
 </details>
 <details>

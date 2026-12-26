@@ -72,22 +72,3 @@
 ![Zed](https://img.shields.io/badge/Zed-084CCF?style=flat-square&logo=zedindustries&logoColor=white)
 ![Homebrew](https://img.shields.io/badge/Homebrew-FBB040?style=flat-square&logo=homebrew&logoColor=black)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
-
-## Token Activity
-
-<!-- TOKEN-ACTIVITY:START -->
-<details open>
-<summary><b>2026</b></summary>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/token-activity-2026-dark.svg?v=b0935f5990a1">
-  <img alt="Token activity heatmap for 2026: 33.4B tokens. Companies: OpenAI 76.7%, Anthropic 8.1%, Google 6.6%, Qwen 5.4%, Other 3.2%." src="assets/token-activity-2026-light.svg?v=533ce0557183" width="100%">
-</picture>
-</details>
-<details>
-<summary><b>2025</b></summary>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/token-activity-2025-dark.svg?v=a970fdd1cf33">
-  <img alt="Token activity heatmap for 2025: 1.8B tokens. Companies: Qwen 62.7%, Anthropic 20.1%, OpenAI 6.0%, Cursor 4.4%, Other 6.8%." src="assets/token-activity-2025-light.svg?v=84c968c70df1" width="100%">
-</picture>
-</details>
-<!-- TOKEN-ACTIVITY:END -->
